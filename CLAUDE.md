@@ -30,7 +30,8 @@ the incremental implementation strategy agreed afterward.
   instructions. Documentation-only setup does not require application scaffolding.
 - Keep reporting concise. State what exists, what was verified, and what remains.
 
-AGENTS.md and CLAUDE.md contain the same instructions. Keep them synchronized.
+This file holds all agent instructions. AGENTS.md only points here; do not
+copy instructions into it.
 
 ## Local development
 
